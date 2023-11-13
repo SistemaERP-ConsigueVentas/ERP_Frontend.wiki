@@ -12,6 +12,8 @@ UI:
 
 * [Shadcn UI](https://ui.shadcn.com/) es una biblioteca de componentes de UI para React. Proporciona una serie de componentes predefinidos que puedes usar en tu aplicación.
 
+* [Lucide React](https://lucide.dev/icons/) es una biblioteca de iconos consistentes hecho por la comunidad.
+
 Validación:
 
 * [React Hook Form](https://react-hook-form.com/) es una biblioteca para manejar formularios en React de manera eficiente y con un mínimo de código. Proporciona hooks para manejar el estado del formulario, la validación de los campos, y el manejo de los errores.
