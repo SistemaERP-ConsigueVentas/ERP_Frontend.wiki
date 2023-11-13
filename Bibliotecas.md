@@ -1,25 +1,23 @@
-### Gestión de Estado:
+Desarrollo:
 
-* [Redux Toolkit](https://redux-toolkit.js.org/) es una solución oficial para escribir código Redux de manera más eficiente. Proporciona un conjunto de herramientas que facilitan la configuración y el uso de Redux en tus aplicaciones.
+* [Redux Toolkit](https://redux-toolkit.js.org/) es una biblioteca oficial de Redux que proporciona una serie de utilidades para simplificar la configuración de Redux en tu aplicación. Facilita la configuración de tu tienda Redux, la creación de acciones y reductores, y la integración con middleware como Redux Thunk y Redux Saga. 
 
-* [Zod](https://zod.dev/) es una biblioteca de validación de datos en tiempo de ejecución para JavaScript y TypeScript. Permite definir esquemas de validación y luego usarlos para validar datos en tiempo de ejecución.
+* [React Query](https://tanstack.com/query/v4/docs/react/adapters/react-query) es una biblioteca para manejar el estado del servidor en aplicaciones de React. Proporciona hooks para realizar solicitudes de datos de manera eficiente y manejar el estado de la caché de los datos.
 
-### Formularios:
+* [Axios](https://axios-http.com/docs/intro) es una biblioteca que proporciona una API fácil de usar para realizar solicitudes HTTP desde el navegador o Node.js. Es compatible con la promesa nativa de JavaScript y tiene un amplio conjunto de características, incluyendo la cancelación de solicitudes, la transformación de datos, y el manejo de cookies.
 
-* [React Hook Form](https://react-hook-form.com/) es una biblioteca que te permite manejar formularios en React de una manera más eficiente y con menos código. Proporciona una serie de hooks que te permiten manejar la validación y el manejo de los datos del formulario. 
+UI:
 
-### Estilos:
+* [Tailwind CSS](https://tailwindcss.com/) es una biblioteca de utilidad de CSS que te permite construir diseños personalizados directamente en tu HTML. En lugar de proporcionar componentes predefinidos, Tailwind te permite construir tus propios componentes a partir de clases de utilidad.
 
-* [Tailwind CSS](https://tailwindcss.com/) es un marco de trabajo de CSS que proporciona clases de utilidad para construir diseños personalizados. No tiene un diseño predefinido, lo que te permite crear cualquier diseño que desees.
+* [Shadcn UI](https://ui.shadcn.com/) es una biblioteca de componentes de UI para React. Proporciona una serie de componentes predefinidos que puedes usar en tu aplicación.
 
-### Consulta de Datos:
+Validación:
 
-* [React Query](https://tanstack.com/query/v4/docs/react/adapters/react-query) es una biblioteca para manejar el estado del servidor en aplicaciones React. Proporciona herramientas para manejar la obtención, el almacenamiento en caché, la sincronización y la actualización del estado del servidor en tus aplicaciones web.
+* [React Hook Form](https://react-hook-form.com/) es una biblioteca para manejar formularios en React de manera eficiente y con un mínimo de código. Proporciona hooks para manejar el estado del formulario, la validación de los campos, y el manejo de los errores.
 
-### Tipado:
+* [Zod](https://zod.dev/) es una biblioteca para la validación de datos en JavaScript y TypeScript. Proporciona una API de tipo seguro para definir esquemas de validación y realizar validaciones de datos.
 
-* [TypeScript](https://www.typescriptlang.org/) es un superconjunto de JavaScript que añade tipos estáticos y objetos orientados a objetos a la lengua. Es utilizado para desarrollar aplicaciones a gran escala y garantizar la calidad del código.
+Tipado:
 
-### UI:
-
-* [Shadcn UI](https://ui.shadcn.com/) es una biblioteca de componentes de interfaz de usuario para React. Aunque no se encontró información detallada en la página proporcionada, es probable que proporcione componentes de UI listos para usar para acelerar el desarrollo de la interfaz de usuario.
+* [TypeScript](https://www.typescriptlang.org/) es un superconjunto de JavaScript que añade tipos estáticos y objetos orientados a objetos. Es una excelente opción para proyectos grandes y complejos debido a sus características de seguridad de tipo y autocompletado. 
